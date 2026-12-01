@@ -116,8 +116,10 @@ GPM077427	M	Y	jds Spezialgebiet sein	E	be sb's specialty (or specialization)
 GPM078529	M	Y	Menschen mit Behinderung(en) (Pl.); behinderte Menschen (Pl.)	N	people with disabilities, disabled people																						no art.
 GPM078787	M	Y	gut beleuchtet	A	well-lit																						
 GPM080897	M	Y	Wahrheit oder Pflicht	N	Truth or Dare (game)																						
+GPM081454	M	Y	Mut beweisen	CW	prove one's courage								sie hat viel Mut bewiesen	she showed much courage													
 GPM082971	M	Y	spazieren gehen	V	go for a walk								laufen gehen	change verb												4.1	
 GPM083111	M	Y	der Indische Ozean	N	Indian Ocean																				Indischer Ozean:NOART		
+GPM083184	M	Y	jetzt oder nie	CW	now or never																						
 GPM084028	M	Y	sich unter die Gäste mischen	V	mingle ()								auf der Party hat er sich unter die 100 Gäste gemischt (o. Leute)	he mingled at the party with the 100 guests													
 GPM085213	M	N	vor der Haustür (einer P.)	E	be on sb's doorstep (lit.)								X liegt/steht vor seiner Haustür; see note	X is on his doorstep													
 GPM085837	M	Y	ins Exil schicken (jdn); exilieren (jdn)	V	exile (sb)																				das Exil:PART; exilieren:DE1		1: NVV, 2: single word
@@ -229,7 +231,7 @@ GPM144925	M	N	nicht sonderlich	A									nicht sonderlich begeistert
 GPM145115	M	Y	weggehen wie warme Semmeln	E	sell like hot cakes										HW	weggehen wie warme Semmeln	https://de.wiktionary.org/wiki/weggehen_wie_warme_Semmeln					0	n_idint_0	n_idiom_lt10			
 GPM146061	M	N	Köpfchen haben	A																					Köpfchen:PART		give: be ...
 GPM148011	M	Y	von ... Herkunft sein	A	of x descent								das Herkunftsland	country of ~												1.4	
-GPM149063	M	Y	sich auf dem Heimweg machen	V	make one's way home								am Ende der Veranstaltung, machte ich mich auf dem Heimweg - allein	at the end of the event, I made my way home – alone													
+GPM149063	M	Y	sich auf den Heimweg machen	V	make one's way home								am Ende der Veranstaltung, machte ich mich auf den Heimweg - allein	at the end of the event, I made my way home – alone													
 GPM149392	M	Y	wer weiß?	E	who knows? (i.e., I don't know and it's not clear who knows)								wer weiß, was ...	who knows, what ...													
 GPM151102	M	Y	ich komme gern	E	I'll be glad to come																						
 GPM151716	M	Y	alle zwei (+ Pl.)	E	every two (weeks / months / years / etc.)								alle zwei Wochen / Monate / Jahre	every two weeks / months / years													
@@ -277,7 +279,7 @@ GPM177593	M	Y	das ist doch ein alter Hut!	E	that's old news!																				
 GPM177840	M	Y	das Dritte Reich	N	Third Reich																				Drittes Reich:NOART	10.1	
 GPM178079	M	Y	die saure Gurke	N	the pickle																				?		
 GPM178697	M	Y	nach eigenem Eingeständnis	A	by his own admission																						
-GPM179878	M	Y	sich für einen Kurs anmelden	V	register for a course																						
+GPM179878	M	Y	sich für einen Kurs anmelden (o. zu einem)	V	register for a course																						
 GPM180191	M	Y	sich mit jdm in Verbindung setzen; erreichen (jdn)	V	get in touch with sb								X ist unter der Telefonnummber ABC zu erreichen (o. X ist zu erreichen unter der ...)	X can be reached at the phone number ABC									n_idint_nan	n_idiom_None			3 answers: get in contact with sb, by phone, in writing
 GPM182500	M	Y	ich weiß nur eins:	E	I know just one thing:																						
 GPM182560	M	N	Butter bei die Fische (ugs)	E									jetzt mal ~		HW	Butter bei die Fische	https://de.wiktionary.org/wiki/Butter_bei_die_Fische					0	n_idint_0	n_idiom_lt10			
@@ -303,6 +305,7 @@ GPM194996	M	Y	das entzündungshemmende Medikament	N	anti-inflammatory								ein
 GPM195586	M	Y	für wohltätige Zwecke spenden (etw)	V	donate (sth) to charity																						
 GPM195978	M	Y	weh mir!	E	woe is me!																				weh:PART		cognate
 GPM196340	M	Y	was erlauben Sie sich!	E	how dare you!																						Sie (what gives you the right!)
+GPM196649	M	Y	das Gegenteil beweisen	CW	prove the opposite								er konnte das Gegenteil beweisen	he was able to prove the opposite													
 GPM197130	M	Y	der graue Star; der Star	N	cataract																				grauer Star:NOART		2: shorter
 GPM197789	M	Y	den Tisch decken	V	set the table (e.g., for a meal)																				decken:PART		
 GPM197818	M	Y	jdn zu Tränen rühren	E	move sb to tears								sein Herz rühren	move his heart											rühren:PART		
@@ -427,6 +430,7 @@ GPM279509	M	Y	im X 2010	CW	in X 2010 [X = a month]								im Oktober 2010	in Oct
 GPM279635	M	N	Honig aus etw saugen	E											HW	aus etwas Honig saugen	https://de.wiktionary.org/wiki/aus_etwas_Honig_saugen					2	n_idint_2	n_idiom_lt10	aus etwas Honig saugen:BADX		use a food item (fig) (inf)
 GPM279973	M	Y	in Flaschen abfüllen (etw); in Flaschen füllen (etw)	V	bottle (sth) (of a liquid)																				abfüllen:PART; füllen:PART		2: same phrase, diff. verb, how does meaning differ
 GPM280493	M	N	Nutzen aus etw D ziehen	V									Gewinn/Profit aus etw ziehen												das Nutzen:PART		
+GPM280802	M	Y	in weniger entwickelten Ländern	CW	in less-developed countries								in Entwicklungsländern	in developing countries													
 GPM280984	M	Y	die innere Blutung	CW	the internal bleeding																						
 GPM282188	M	Y	die sexuelle Orientierung	N	the sexual orientation																						
 GPM282906	M	Y	schuldig sein (jdm ~)	V	be in debt (to sb), owe (sb)								was bin ich Ihnen schuldig? - 50 Euro, bitte	what do I owe you? – 50 euros, please													
@@ -463,13 +467,14 @@ GPM305351	M	Y	Hausarrest geben (einem Kind)	V	ground (a child)
 GPM306588	M	Y	jdm den Stinkefinger zeigen	N	flip sb off, show sb the bird																				der Stinkefinger:PART		
 GPM308271	M	Y	zum Chinesen gehen	E	go out for Chinese (food)								zum Mexikaner gehen	go out for Mexican (food)												4.8	
 GPM308485	M	Y	jdn zum Sklaven einer S. machen (o. sich zum ....)	CW	make sb a slave of sth								wir sollten uns nicht zum Sklaven X machen	we shouldn't enslave ourselves to X													
+GPM308822	M	Y	in fernen Ländern	CW	in distant lands (location)																						
 GPM309650	M	N	gewachsen sein ([jdm/etw])	V									X ist einer schwierigen Lage gewachsen														
 GPM309856	M	N	die Weichen für etw stellen	V											HW	die Weichen für etwas stellen	https://de.wiktionary.org/wiki/die_Weichen_f%C3%BCr_etwas_stellen					35	n_idint_35	n_idiom_10_50	die Weichen für etwas stellen:BADX		
 GPM310074	M	Y	so schnell wie möglich (=möglichst schnell)	E	as fast as possible								so schnell ich kann	as fast as I can													
 GPM310997	M	Y	an seinen Händen klebt Blut	E	he has blood on his hands										HW	an jemandes Händen klebt Blut	https://de.wiktionary.org/wiki/an_jemandes_H%C3%A4nden_klebt_Blut					0	n_idint_0	n_idiom_lt10	an jemandes Händen klebt Blut:BADX		
 GPM311554	M	Y	fit bleiben	V	keep fit, stay fit																						
 GPM313231	M	Y	vom gleichen Schlag sein	E	from the same cloth (fig.)																		n_idint_nan	n_idiom_None			
-GPM313707	M	N	auf Wiedersehen!; tschüss! (inf.); auf Wiederhören! (on phone)	I	bye, goodbye								mach's gut! (ugs); viel Spaß!; bis dann!; bis später!; bis Samstag!; bis Morgen!; bis nächste Woche!; tschüs! (also valid spelling); ciao													1.1	
+GPM313707	M	N	auf Wiedersehen!; tschüss! (inf.) (o. tschüs); auf Wiederhören! (on phone)	I	bye, goodbye								bis Samstag!; bis morgen!													1.1	
 GPM315048	M	Y	im Stehen	CW	while standing, in a standing position																						
 GPM315373	M	Y	auf Hochtouren	A	at full-speed / full-throttle								auf Hochtouren laufen / arbeiten	run / work ~													
 GPM319626	M	Y	schau mal!; sieh mal!; guck mal!	E	look!								schauen Sie mal!, sehen Sie mal!, gucken Sie mal!	give 'Sie' versions													du forms for all
@@ -494,7 +499,7 @@ GPM331306	M	Y	seine Pforten öffnen	V	open one's doors								seine Pforten schl
 GPM331710	M	N	vor allem	A																							
 GPM331769	M	Y	das Für und Wider	E	the pros and cons								das ~ abwägen	weigh the ~									n_idint_nan	n_idiom_None			
 GPM332115	M	Y	der öffentliche Dienst	N	the civil service																				?		i.e., field public employees work in
-GPM332463	M	Y	ein Geheimnis hüten; ein Geheimnis behalten; ein Geheimnis bewahren	CW	guard a secret																				hüten:PART; behalten:PART; bewahren:PART		
+GPM332463	M	Y	ein Geheimnis hüten; ein Geheimnis bewahren	CW	guard a secret																				hüten:PART; behalten:PART; bewahren:PART		2-3: same prefix
 GPM332768	M	N	das ist ein hartes Brot (schweres Brot)	E																					?		
 GPM333043	M	Y	aus dem Gleichgewicht bringen (jdn/etw)	E	make sb lose their balance, bring sth out of balance/kilter																						
 GPM333346	M	Y	das schwere Gerät	N	the heavy machinery																						
@@ -559,11 +564,13 @@ GPM366985	M	Y	Spaß machen (jdm)	CW	be fun (for sb)								es macht ihm keinen S
 GPM367420	M	N	bis zu [dat.]; bis um (bis (um) vier Uhr)	A	until								bis (um) drei Uhr; bis Montag fertig sein (no: zu)	until 3:00 											bis:PART		
 GPM368024	M	Y	so eine Kacke!	E	what crap!																						
 GPM368293	M	Y	guten Tag!	A	good afternoon!																					2.52	
+GPM368394	M	Y	die Höhle des Löwen	CW	lion's den (lit. or fig.), hornets' nest																						
 GPM369969	M	Y	Anfang des zwanzigsten Jahrhunderts (but write: 20.)	A	at the beginning of the 20th century								im frühen zwanzigsten Jahrhundert	give diff. phrase													
 GPM370321	M	N	sich dumm stellen	V									X hat sich dumm gestellt										n_idint_nan	n_idiom_None	sich stellen:PART		
 GPM372044	M	Y	schwach auf der Brust sein (ugs)	E	be a little light / short (re: cash)																						(ugs)
 GPM372593	M	Y	ist ein/eine ... dabei?	E	does it come with ...																				dabei:PART		
 GPM372661	M	Y	Rad schlagen	V	do a cartwheel																						
+GPM373369	M	Y	seine Unschuld beweisen	CW	prove one's innocence								sie musste ihre Unschuld beweisen	she had to prove her innocence													
 GPM373959	M	Y	der geschickte Schachzug	A	the clever move								mit geschickter Hand	with a clever hand											der Schachzug:PART		chess move
 GPM374987	M	Y	eines Tages	A	one day (introducing a story or narrating a story)								zuerst X. Aber eines Tages ...	first X (happened). but one day ...												10.53	
 GPM375178	M	Y	wie oft fälschlicherweise angenommen (wird)	CW	as is often incorrectly assumed								X ist nicht, wie oft fälschlicherweise angenommen (wird), Y	X is not, as is often incorrectly assumed, Y													
@@ -674,6 +681,7 @@ GPM437402	M	Y	das Gleichgewicht halten	E	keep one's balance								etw im Gleich
 GPM437961	M	Y	die Kastanien aus dem Feuer holen (jdm / für jdn ~)	E	save someone's bacon																				für jemanden die Kastanien aus dem Feuer holen:BADX		omit: Kohlen / Kartoffeln
 GPM438096	M	Y	stimmt so! (ugs)	E	keep the change!																				stimmen:PART		
 GPM438393	M	Y	den Tag blaumachen (o. blau machen)	E	play hooky (for a day)																				blaumachen:PART		
+GPM444162	M	Y	die ungerechte Verteilung (einer S.)	CW	the unjust distribution (of sth)																						
 GPM444568	M	Y	der kleine Finger	N	the pinky, little finger																				kleiner Finger:NOART		
 GPM445365	M	Y	ein langärm(e)liges Hemd	N	a long-sleeved shirt																				langärmelig:PART		
 GPM445393	M	Y	mit den Schultern zucken	V	shrug one's shoulders										HW	mit den Schultern zucken	https://de.wiktionary.org/wiki/mit_den_Schultern_zucken					0	n_idint_0	n_idiom_lt10			
@@ -695,6 +703,7 @@ GPM453997	M	Y	auf Selbstlernbasis	E	on a self-learning basis								die Online-K
 GPM454144	M	Y	einfach gestrickt sein	V	simple-minded																				stricken:PART		
 GPM454502	M	Y	in Schweiß gebadet	CW	bathed in sweat																						
 GPM455190	M	Y	kleine Ursache, große Wirkung	SPR	small causes have great effects, similar to 'mighty oaks from little acorns grow'																						
+GPM455440	M	Y	X scheint etw getan zu haben	CW	X seems to have done sth								X scheint die ganze Torte gegessen zu haben	X seems to have eaten the whole cake (Torte)													
 GPM455696	M	Y	über etw hinaus	A	beyond								~ sein/reichen	be / reach beyond sth													beyond sth
 GPM455914	M	Y	Mittel zum Zweck	E	means to an end										ENHW	Mittel zum Zweck	https://en.wiktionary.org/wiki/Mittel_zum_Zweck					42	n_idint_42	n_idiom_10_50			
 GPM455927	M	Y	schlafen gehen; ins Bett gehen	V	go to sleep, go to bed																						1: 2 verbs, 2: NVV
@@ -702,6 +711,7 @@ GPM456103	M	Y	verlegen machen (jdn)	V	embarrass (sb)								verlegen sein	be emb
 GPM456272	M	Y	alles andere	N	anything but								er ist alles andere als geduldig	he is anything but patient													
 GPM456321	M	Y	so nah, und doch so fern	E	so near, and yet so far																						
 GPM457308	M	N	sich Respekt verschaffen	CW									ich habe mir Respekt verschafft (o. gewonnen: lower freq)	I won (1/2) respect													
+GPM460298	M	Y	hohen Komfort bieten (o. höheren)	N	offer ↑ comfort								dieses Flugzeug bietet hohen Komfort (o. höheren)	this airplane offers ↑ comfort													
 GPM461055	M	Y	jds Ein und Alles	E	sb's one and only																						
 GPM461679	M	Y	das Vereinigte Königreich	N	the United Kingdom																				Vereinigtes Königreich:NOART		
 GPM462946	M	N	Brücken mit jdm/etw schlagen	E																							not: Links o. Glieder
@@ -789,7 +799,6 @@ GPM513038	M	Y	sie beide	N	they both								sie beide kommen aus Berlin (o. sie k
 GPM513870	M	Y	mit heißer Nadel gestrickt (o. mit der heißen ...)	A	thrown together										HW	mit heißer Nadel gestrickt	https://de.wiktionary.org/wiki/mit_hei%C3%9Fer_Nadel_gestrickt					0	n_idint_0	n_idiom_lt10			
 GPM513979	M	N	in geringem Umfang	A																							
 GPM514314	M	Y	die Handschrift einer P. tragen	E	bear the mark of sb (fig.)																		n_idint_nan	n_idiom_None			
-GPM514515	M	Y	der Bankier im Investmentgeschäft	CW	investment banker																						
 GPM514630	M	Y	in x Weise	A	in an X manner																				die Weise:PART		
 GPM515044	M	Y	das Gaspedal durchtreten (o. durchdrücken)	E	slam on the gas																				?		omit: Gas geben
 GPM515056	M	Y	in welchem Jahr/Monat bist du geboren?	E	in what year / month were you born?																						
@@ -853,6 +862,7 @@ GPM552313	M	N	undicht sein; lecken	V	be leaky, leak								das Dach / die Tank /
 GPM552327	M	Y	sich massieren lassen; eine Massage bekommen	V	get a massage																						two of the answers are NVV
 GPM552621	M	Y	die europäische Integration	N	the European integration																						
 GPM553146	M	N	vom Leder ziehen	V									XYZ, zog A vom Leder		HW	vom Leder ziehen	https://de.wiktionary.org/wiki/vom_Leder_ziehen					1	n_idint_1	n_idiom_lt10			
+GPM553443	M	Y	die Augen tränen lassen	CW	make sb's eyes water								die Gase lassen die Augen tränen [deWK]	the gasses make the eyes water													
 GPM553957	M	Y	das beruht auf Gegenseitigkeit	E	the feeling is mutual																		n_idint_nan	n_idiom_None	die Gegenseitigkeit:PART		
 GPM554467	M	Y	noch nicht; noch kein-	A	not yet								ich habe noch nicht gegessen; ich habe noch kein Auto gekauft	I haven't eaten yet; I haven't bought a car yet													see table
 GPM555858	M	Y	von links	A	from the left																						
@@ -866,6 +876,7 @@ GPM557850	M	Y	jdn/etw aus den Augen verlieren	E	lose sight of sb/sth, fall out o
 GPM558483	M	Y	Macht abgeben (o. die Macht)	CW	give up power																						
 GPM558925	M	Y	ich kann schweigen	E	I can keep quiet																				schweigen:PART		
 GPM560119	M	Y	vom Hals abwärts gelähmt	CW	paralyzed from the neck down																						
+GPM561158	M	Y	in nicht allzu ferner Zukunft	CW	in the not-too distant future																						
 GPM561620	M	Y	sich selbst ins Knie schießen	E	shoot oneself in the foot (fig.)								er hat sich selbst ins Knie geschossen	he shot himself in the foot (fig.)													
 GPM562455	M	Y	aus den eigenen Reihen	CW	from one's own ranks								in den eigenen Reihen	in one's own ranks													
 GPM562774	M	N	kaum dass ...	A	no sooner had								kaum dass er begonnen hatte, klopfte es an die Tür; no, see other example	no sooner had her begun, there was a knock at the door													
@@ -925,7 +936,7 @@ GPM588155	M	Y	frei erfunden	A	completely made-up																				erfinden:PAR
 GPM588400	M	Y	mal sehen!	E	we'll see!																						
 GPM588688	M	Y	als ob; als wenn (less common)	A	as if								sie lief direkt in der Wohnung hinein, als ob sie ihn nicht gehört hätte	she walked right in the apartment, as if she hadn't heard him												9.51	
 GPM588760	M	Y	die Stimme der Vernunft	CW	the voice of reason																						
-GPM588947	M	Y	etwas Neues versuchen	E	try something new																						
+GPM588947	M	Y	etwas Neues versuchen (o. ausprobieren)	E	try something new																						
 GPM589190	M	Y	im Januar	A	in January								im Januar 2010; im Januar desselben Jahres	in January 2010; in January of the same year												5.53	
 GPM589343	M	Y	im Herbst	A	in fall																				der Herbst:PART	5.53	
 GPM590878	M	Y	die häusliche Gewalt	CW	the domestic violence																						
@@ -1024,6 +1035,7 @@ GPM650108	M	Y	reif werden; reifen	V	ripen ()								sein Entschluss reift, ZUS	h
 GPM650421	M	Y	wie geht's?; wie geht es Ihnen?	I	how are you?																				wie geht's:DE1; wie geht es dir:PART; gehen:PART	1.11	
 GPM650651	M	Y	gestern früh	A	yesterday morning																				?		
 GPM650743	M	Y	aus steuerlichen Gründen	A	for tax purposes																						
+GPM651446	M	Y	die Geschichte Europas	CW	history of Europe																						
 GPM652356	M	Y	ich glaube, dass ...	E	I guess, that ...								ich meine, dass ...	change verb													but I'm not sure
 GPM652640	M	Y	wie viel Ziet	A	how much time																						give parallel construction
 GPM653916	M	Y	den Braten riechen	E	smell a rat								sie hat einen Braten gerochen	she smelled a rat	HW	den Braten riechen	https://de.wiktionary.org/wiki/den_Braten_riechen					2	n_idint_2	n_idiom_lt10			
@@ -1092,6 +1104,7 @@ GPM696578	M	Y	ich habe mir eine Glatze rasiert	CW	I shaved my head
 GPM697527	M	Y	der richtige Mann zur richtigen Zeit (o. zum richtigen Zeitpunkt)	CW	the right man at the right time																						
 GPM698525	M	Y	ich bin gespannt ...	E	I'm anxious to see (o. to learn, etc)																						
 GPM699222	M	Y	wo der Schuh drückt sehen	E	see where the pain points are (fig.)								sie kann wo der Schuh drückt sehen	she can see where the pain point is	HW	wo der Schuh drückt	https://de.wiktionary.org/wiki/wo_der_Schuh_dr%C3%BCckt					0	n_idint_0	n_idiom_lt10	wo der Schuh drückt:PART		
+GPM699590	M	Y	in ferner Zukunft	CW	in the distant future																						
 GPM699806	M	Y	sich/jdm eine Prellungen an etw zuziehen; sich D etw prellen	V	bruise (sb/oneself)								Prellungen erleiden; ich habe mir eine Prellung ans Knie zugezogen, ich habe mir das Knie geprellt; er hat geprellte Rippen	get bruised up; I bruised my knee; he has bruised ribs											die Prellung:PART; prellen:PART		
 GPM700703	M	Y	in den neunziger Jahren	A	in the nineties								in den Neunzigerjahren; in den Neunzigern	give spelling variant; give shorter phrase													first give longer variant and then shorter
 GPM700789	M	Y	sich auf die Zehenspitze stehen	V	stand on one's tiptoes																				die Zehespitze:PART		
@@ -1159,6 +1172,7 @@ GPM734194	M	Y	den Hals recken	E	crane one's neck
 GPM735132	M	Y	jdm sind die Hände gebunden	E	sb's hands are tied (fig.)								mir sind die Hände gebunden (also in Addl sheet)	my hands are tied	HW	jemandem sind die Hände gebunden	https://de.wiktionary.org/wiki/jemandem_sind_die_H%C3%A4nde_gebunden					12	n_idint_12	n_idiom_10_50	jemandem sind die Hände gebunden:BADX		
 GPM735192	M	Y	ein Verhältnis haben; eine Affäre haben	V	have an affair								ich glaube, ihr Mann hat ein Verhältnis [DiB]	I think her husband is having an affair.												8.4	
 GPM735858	M	Y	möglichst viel; so viel wie möglich	A	as many as possible																				?		
+GPM736656	M	Y	der Tag ist nicht fern, an dem ... (o. dass ...)	E	the day is not far off, on which ... (o. that ...)								der Tag sei nicht fern, an dem ...	the day is (reportedly) not far off, on which ...													
 GPM737029	M	Y	die herrschende Meinung	N	the prevailing opinion																				herrschend:PART		
 GPM737099	M	Y	im Radio	A	on the radio								ich habe das im Radio gehört; im Auto läuft das Lied XYZ im Radio	I heard that on the radio; in the car, the song XYZ is on the radio													
 GPM737475	M	N	rückgängig machen; ungeschehen machen (etw)	V	undo (sth)								eine Revolution ~ machen (either ok); die Bestellung rückgängig machen		HW	etwas rückgängig machen	https://de.wiktionary.org/wiki/etwas_r%C3%BCckg%C3%A4ngig_machen					534	n_idint_534	n_idiom_gt50	etwas rückgängig machen:BADX		
@@ -1241,6 +1255,7 @@ GPM788328	M	Y	er schämt sich für sein Land	E	he's ashamed of his country
 GPM789658	M	Y	auf der sicheren Seite sein	E	be on the safe side																		n_idint_nan	n_idiom_None			
 GPM789807	M	Y	die ärtzliche Schweigepflicht	E	the doctor-patient confidentiality																				?		duty of ~ (adj + noun)
 GPM791623	M	Y	einen Alarm auslösen	CW	set off an alarm																						
+GPM793820	M	Y	sein Talent beweisen	CW	prove one's talent																						
 GPM795057	M	N	jdm einen Bären aufbinden	V											HW	jemandem einen Bären aufbinden	https://de.wiktionary.org/wiki/jemandem_einen_B%C3%A4ren_aufbinden					0	n_idint_0	n_idiom_lt10	jemandem einen Bären aufbinden:BADX		use an animal
 GPM795467	M	Y	das Wegwerfen von Müll	N	littering								Müll wegwerfen verboten	No Littering (e.g., on a sign)											?		
 GPM796297	M	Y	wie steht mir ...?; wie sehe ich in ... aus?	E	how do I look in ...?								wie steht mir diese Bluse?; wie sehe ich in dieser Bluse aus?	how do I look in this blouse?; give diff. phrase													
@@ -1319,19 +1334,21 @@ GPM843646	M	Y	wie sieht die Zukunft (einer S.) aus?	CW	how does the future look?
 GPM843817	M	Y	Radio hören	CW	listed to the radio								hörst du gern Radio?	do you like to listen to the radio?													see table
 GPM843940	M	Y	seinen Blick für etw schärfen	E	keep one's eyes peeled for sth								seine Sinne für etw schärfen	not just one's eyes, but ...													
 GPM845128	M	Y	jdm Honig ums Maul schmieren	E	butter sb up																		n_idint_nan	n_idiom_None	jemandem Honig ums Maul schmieren:BADX		
+GPM845645	M	Y	über dem Gesetz stehen	CW	be above the law																						
 GPM845729	M	Y	der sanfte Tourismus	A	the more eco-friendly tourism																						
 GPM848419	M	Y	guten Abend!	E	good evening!																					1.1	
 GPM848450	M	Y	zum Arzt	A	to the doctor								ich muss diesen Nachmittag zum Arzt	I have to go do the doctor this afternoon											zu:PART		
 GPM849021	M	Y	an der Spitze (einer S.) stehen; führen (etw)	V	lead (sth)								X steht an der Spitze der Verkaufsteilung (o. X führte die V...)	he leads the sales department													1: prep phrase + vb, 2: vb (lead)
 GPM852078	M	Y	Kette rauchen	E	chain-smoke								sie raucht Kette; der Kettenraucher	she's a chain smoker; give noun for person													
 GPM854729	M	Y	oder so	E	or so (giving an approximate number)								5 Meter oder so	5 meters or so													
-GPM854780	M	Y	der oberere Atemweg	CW	the upper respiratory tract																						
+GPM854780	M	Y	der obere Atemweg	CW	the upper respiratory tract																						
 GPM854896	M	Y	wo waren wir stehen geblieben?	CW	where did we let off? (e.g., when resuming an interrupted discussion)																						
 GPM857313	M	N	die äußere Erscheinung; das Aussehen	N	appearance								in seiner äußeren Erscheinung ist er ein X-er Mensch; gutes Aussehen verbessert die Karrierechancen													9.5	
 GPM859599	M	Y	hervorragend in etw sein	V	excel in sth								er war hervorragend in Leichtathletik (o. herausragend?)	he was outstanding in track and field													see table
 GPM859749	M	Y	X hat das Image von Y beschädigt	CW	X has damaged the image of Y								X hat dem Image von Y geschadet	change the verb													omit: gekratzt
 GPM859872	M	N	weibliche List	N									mit weiblicher List														
 GPM860232	M	Y	groß angelegt	A	large scale								eine spätere, groß angelegte Studie (einer S.)	a later, large-scale study (of sth)													
+GPM860903	M	Y	weniger X (X = Adj.)	A	less X (X = adj.)								eine weniger X-e Y	a less X Y (X = adj.)													
 GPM861046	M	N	alle zwei Wochen; zweiwöchentlich	E	every two weeks, biweekly								zweimonatlich; zweistündlich; halbstündlich	every two month													
 GPM861416	M	Y	die vorstehenden Zähnen (Pl.)	N	the buck teeth																						
 GPM862520	M	Y	ein einstimmiges Urteil fällen	E	issue an unanimous verdict								Schuldspruch	if guilty verdict													
@@ -1382,6 +1399,7 @@ GPM886958	M	Y	jdm die Daumen drücken (o. für jdn ...)	E	keep one's fingers cro
 GPM887181	M	N	see pronun.	A																							
 GPM887475	M	Y	zu viel	A	too much (quantifier for uncountable noun)								ich habe zu viel Wasser getrunken	I drank too much water													
 GPM888532	M	Y	alle zwei Stunden	E	every two hours																						
+GPM889989	M	Y	wann, wenn nicht jetzt?	RW	when, if not now?								wenn nicht jetzt, wann dann?	rephrase													
 GPM891658	M	Y	egal, wo	E	no matter where																						omit: ___ auch immer
 GPM892271	M	Y	wie lange; seit wann	A	how long								wie lange haben Sie in Florida gewohnt?; seit wann wohnen Sie in Florida? -seit 3 Jahren; wie lange ist Ihr Urlaub?	how long did you live in Florida? (used to live there); how long have you been living in Florida? (still live there); how long is your vacation?												1.54	
 GPM892708	M	Y	jdn in Angst und Schrecken versetzen	E	terrify sb										HW	in Angst und Schrecken versetzen	https://de.wiktionary.org/wiki/in_Angst_und_Schrecken_versetzen					27	n_idint_27	n_idiom_10_50	in Angst und Schrecken versetzen:BADX		
@@ -1445,6 +1463,7 @@ GPM930730	M	Y	etw vorab sehen	V	preview sth								einen Film vorab sehen	previe
 GPM930837	M	Y	zu viel	O	too much (pronoun)																						
 GPM930902	M	Y	das fließende Wasser	E	the running water																				fließend:PART		
 GPM932253	M	N	sich D die Ohren zuhalten	E									sich die Nase zuhalten; sie hat sich die Ohren / Augen / Mund / Nase zugehalten														
+GPM932284	M	Y	X scheint Y zu sein	CW	X seems to be Y								X scheint traurig zu sein	X seems to be sad													
 GPM933650	M	N	Krethi und Plethi	E																							
 GPM933716	M	Y	in der Nacht	A	at night																					2.52	omit: bei ~
 GPM935252	M	Y	auf Nummer sicher gehen	RW	play it safe								man muss auf Nummer sicher gehen	one has to play it safe	HW	auf Nummer sicher gehen	https://de.wiktionary.org/wiki/auf_Nummer_sicher_gehen					6	n_idint_6	n_idiom_lt10			
@@ -1518,6 +1537,7 @@ GPM982289	M	Y	eine Glatze haben	A	be bald (of a person)								er hat eine Glatz
 GPM982713	M	Y	Hausarrest haben	E	be grounded (of a child)								er hat Hausarrest [enWK]	he's grounded													
 GPM982948	M	Y	mit einem blauen Auge davonkommen	E	get off lightly, with minor injuries										HW	mit einem blauen Auge davonkommen	https://de.wiktionary.org/wiki/mit_einem_blauen_Auge_davonkommen					0	n_idint_0	n_idiom_lt10			omit: glimpflich
 GPM983237	M	Y	es geht um Leben und Tod	CW	it's a matter of life and death																						
+GPM984369	M	Y	das Hier und Jetzt	CW	the here and now																						
 GPM984906	M	Y	sich in die Tasche lügen	V	lie through one's teeth								sie lügt sich in die Tasche	she's lying through her teeth	HW	sich in die eigene Tasche lügen	https://de.wiktionary.org/wiki/sich_in_die_eigene_Tasche_l%C3%BCgen					0	n_idint_0	n_idiom_lt10	sich in die eigene Tasche lügen:BADX		
 GPM985674	M	Y	schwacher Trost (o. kleiner)	E	meek consolation								X war nur ein schwacher Trost für Y	X was meek consolation for Y													
 GPM986008	M	Y	mit den Zähnen mahlen	CW	grind one's teeth																						
@@ -1814,6 +1834,7 @@ GPG112178	G	Y	das Los entscheidet	CW	by drawing lots	EN	EN																n_idin
 GPG113155	G	Y	das Blatt wenden	RW		ST	ST								HW	das Blatt hat sich gewendet	https://de.wiktionary.org/wiki/das_Blatt_hat_sich_gewendet						n_idint_nan	n_idiom_None			
 GPG113392	G	N	jdm etw vor die Füße werfen	RW		DE1O	DE1O																n_idint_nan	n_idiom_None			
 GPG114554	G	Y	jdm die Frau ausspannen	RW	'unhitch' someone's wife 	EN	EN																n_idint_nan	n_idiom_None			
+GPG114824	G	Y	bis nächste Woche!	CW	see you next week!	EN	EN																n_idint_nan	n_idiom_None			
 GPG116535	G	Y	jdm Mut zusprechen	CW	talk courage into sb	DE1O	DE1O																n_idint_nan	n_idiom_None	zusprechen:PART		
 GPG117236	G	Y	klein beigeben	RW		DE1O	DE1O	nachgeben	https://de.wiktionary.org/w/index.php?title=klein_beigeben&oldid=9655221	2023-01-14	SYN				HW	klein beigeben	https://de.wiktionary.org/wiki/klein_beigeben					54	n_idint_54	n_idiom_gt50			
 GPG118348	G	N	das endgültige Aus (einer S.)	CW		EN	EN																n_idint_nan	n_idiom_None			
@@ -2305,7 +2326,7 @@ GPG318961	G	Y	zu weit gehen; etw zu weit treiben	RW	go too far (fig.)	DE1O	ST			
 GPG319127	G	Y	X konnte nicht umhin ZUS	V	I couldn't help but (do sth) (e.g., I couldn't help but to overhear ...)	DE1O	ST																n_idint_nan	n_idiom_None	umhinkönnen:PART		
 GPG320306	G	N	kurz vor knapp	RW		ST	ST																n_idint_nan	n_idiom_None			
 GPG320326	G	Y	etw zu Geld machen	RW	get money for sth	ST	ST								HW	etwas zu Geld machen	https://de.wiktionary.org/wiki/etwas_zu_Geld_machen					22	n_idint_22	n_idiom_10_50			
-GPG320421	G	Y	was zum Geier	CW	what the devil? (but use animal)	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG320421	G	Y	was zum Geier	CW	what the devil	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG320836	G	N	im Sande verlaufen	RW		ST	ST								HW	im Sande verlaufen	https://de.wiktionary.org/wiki/im_Sande_verlaufen					44	n_idint_44	n_idiom_10_50			
 GPG320895	G	Y	nach seiner Pfeife tanzen	RW	follow sb's instructions, do what sb says (fig.)	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG320949	G	Y	die durchzechte Nacht	A	the night where much was drunk	ST	ST																n_idint_nan	n_idiom_None			
@@ -2374,9 +2395,9 @@ GPG352054	G	N	im Gefolge (einer S.)	A		DE1	DE1																n_idint_nan	n_idio
 GPG352716	G	Y	in einem Verhältnis zu etw stehen	CW	be in proportion to sth	ST	ST																n_idint_nan	n_idiom_None	das Verhältnis:PART		
 GPG353793	G	Y	einen Streich spielen (jdm)	RW	play a prank (on sb)	EN	EN																n_idint_nan	n_idiom_None			
 GPG354026	G	Y	mit jdm auf Du und Du stehen	RW	use informal address with sb	DE1O	DE1O																n_idint_nan	n_idiom_None			
-GPG354293	G	Y	die Hosen anhaben	CW	wear the pants (fig.) in a relationship	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG354293	G	Y	die Hosen anhaben	CW	wear the pants (fig.) in a relationship	ST	ST																n_idint_nan	n_idiom_None			
 GPG355444	G	Y	jdm ähnlich sehen	CW	look similar to sb	EN	EN																n_idint_nan	n_idiom_None			
-GPG355778	G	Y	Wurzeln schlagen	RW	put down roots	DE1O	ST								ENHW	Wurzeln schlagen	https://en.wiktionary.org/wiki/Wurzeln_schlagen					16	n_idint_16	n_idiom_10_50			
+GPG355778	G	Y	Wurzeln schlagen	RW	put down roots	ST	ST								ENHW	Wurzeln schlagen	https://en.wiktionary.org/wiki/Wurzeln_schlagen					16	n_idint_16	n_idiom_10_50			
 GPG356007	G	Y	etwas/nichts gegen etw haben	CW	have something / nothing against sb	DE1	DE1																n_idint_nan	n_idiom_None			
 GPG356201	G	Y	von Kopf bis Fuß	RW	from head to toe	ST	ST																n_idint_nan	n_idiom_None			
 GPG356520	G	N	sich etw im Kopf (einer P.) abspielen	RW		EN	EN																n_idint_nan	n_idiom_None			
@@ -2421,7 +2442,7 @@ GPG373396	G	Y	die dümmsten Bauern ernten die dickeste Kartoffeln (o. größte, 
 GPG373560	G	N	im Beisein (einer P.)	CW		ST	ST																n_idint_nan	n_idiom_None			
 GPG373573	G	N	einen Termin absprechen	CW		ST	ST																n_idint_nan	n_idiom_None	absprechen:PART		
 GPG374657	G	Y	ein Glück! (o. was für ein Glück!)	E	what luck!	DE1O	DE1O																n_idint_nan	n_idiom_None			
-GPG375166	G	Y	es besteht Grund zur Annahme dass ... (o. es gibt, o. Grund für)	CW	there's reason to assume that ...	EN	EN																n_idint_nan	n_idiom_None			
+GPG375166	G	Y	es besteht Grund zur Annahme dass ... (o. es gibt, o. Grund für)	CW	there's reason to assume that ...	EN	EN																n_idint_nan	n_idiom_None			omit: gibt
 GPG375297	G	Y	Klebstoff schnüffeln	CW	sniff glue	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG375691	G	N	das süße Gift	CW		EN	EN																n_idint_nan	n_idiom_None			
 GPG375800	G	Y	jdn/etw an der kurzen Leine führen (o. halten)	RW	keep sb/sth on a short leash	DE1O	ST																n_idint_nan	n_idiom_None			
@@ -2514,7 +2535,7 @@ GPG413902	G	Y	gang und gäbe	RW		ST	ST								HW	gang und gäbe	https://de.wikti
 GPG413936	G	Y	Zeit verplempern	CW	waste time	ST	ST																n_idint_nan	n_idiom_None			
 GPG414240	G	Y	ein komfortabler Vorsprung	CW	a comfortable lead	EN	EN																n_idint_nan	n_idiom_None			
 GPG414491	G	N	einen Wirbel machen	CW		DE1O	DE1O																n_idint_nan	n_idiom_None			
-GPG414583	G	Y	Grad Kälte	CW	degrees below zero	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG414583	G	Y	Grad Kälte	CW	degrees below zero	ST	ST																n_idint_nan	n_idiom_None			
 GPG414762	G	N	im Grunde	A		DE1O	DE1O																n_idint_nan	n_idiom_None			
 GPG414820	G	Y	in der Regel	A	as a rule, normally	DE1O	DE1O																n_idint_nan	n_idiom_None			
 GPG415502	G	Y	Treppen steigen (o. Stufen)	V	climb steps	ST	ST																n_idint_nan	n_idiom_None			
@@ -2525,12 +2546,12 @@ GPG417223	G	Y	einen Keil zwischen zwei Leute treiben	RW	drive a wedge between tw
 GPG417379	G	Y	einen Deckel abnehmen	CW	take off a lid	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG418951	G	N	vom alten Schlag (o. etw alten Schlag(e)s)	RW		ST	ST																n_idint_nan	n_idiom_None			
 GPG419081	G	Y	sich in guter Gesellschaft befinden	RW	be in good company	EN	EN																n_idint_nan	n_idiom_None			
-GPG419222	G	N	den Arsch offen haben	CW		ST	ST																n_idint_nan	n_idiom_None			
+GPG419222	G	Y	den Arsch offen haben	CW		ST	ST	einen Vogel haben, spinnen	https://de.wiktionary.org/w/index.php?title=den_Arsch_offen_haben&oldid=9746426	2023-03-03	SYN	Y											n_idint_nan	n_idiom_None			
 GPG419368	G	Y	Haus und Hof	RW	all one's possessions	ST	ST								HW	Haus und Hof	https://de.wiktionary.org/wiki/Haus_und_Hof					36	n_idint_36	n_idiom_10_50			
 GPG419536	G	Y	die Tatsachen verdrehen	CW	twist the facts	EN	EN																n_idint_nan	n_idiom_None			
 GPG419846	G	Y	jdm einen Besuch abstatten (o. machen)	RW	pay sb a visit	EN	EN								ENHW	einen Besuch abstatten	https://en.wiktionary.org/wiki/einen_Besuch_abstatten					70	n_idint_70	n_idiom_gt50			
 GPG419901	G	Y	zur Miete wohnen	CW	rent () (be a renter, not a home-owner)	EN	EN																n_idint_nan	n_idiom_None			
-GPG420026	G	Y	schwer von Begriff	CW	slow on the uptake	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG420026	G	Y	schwer von Begriff	CW	slow on the uptake	ST	ST																n_idint_nan	n_idiom_None			
 GPG420474	G	Y	etw in Auftrag geben	RW	commission sth	ST	ST																n_idint_nan	n_idiom_None			
 GPG421959	G	Y	zur Welt bringen (jdn)	RW	bear (sb)	DE1O	DE1O	gebären (jdn)	https://de.wiktionary.org/w/index.php?title=zur_Welt_bringen&oldid=10657005	2026-05-06	SYN				HW	zur Welt bringen	https://de.wiktionary.org/wiki/zur_Welt_bringen					389	n_idint_389	n_idiom_gt50			
 GPG422517	G	Y	ganz der Alte sein (o. die Alte, o. das Alte)	CW	be the same old person	EN	EN																n_idint_nan	n_idiom_None			
@@ -2540,7 +2561,6 @@ GPG423291	G	Y	was zum Teufel ... ?	CW	what the devil?	EN	EN																n_idi
 GPG423481	G	Y	auf einem anderen Blatt stehen	CW	be sth else altogether	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG423539	G	Y	so weit das Auge reicht	RW	as far as the eye can see	EN	EN								HW	so weit das Auge reicht	https://de.wiktionary.org/wiki/so_weit_das_Auge_reicht					1	n_idint_1	n_idiom_lt10			
 GPG424220	G	Y	jdm/sich etw verschaffen	V		ST	ST																n_idint_nan	n_idiom_None			
-GPG424256	G	Y	über dem Gesetz stehen	RW	be above the law	EN	EN																n_idint_nan	n_idiom_None			
 GPG425328	G	N	hier und dort	CW		DE1O	DE1O																n_idint_nan	n_idiom_None			
 GPG425440	G	Y	etw ins Gedächtnis rufen	CW	recall sth	ST	ST																n_idint_nan	n_idiom_None			
 GPG425488	G	Y	hinter etw her sein	CW	be after sth	DE1O	ST																n_idint_nan	n_idiom_None			
@@ -2551,7 +2571,7 @@ GPG428690	G	Y	am Sessel kleben (o. an seinem, o. an seinem Stuhl, usw.)	CW	cling
 GPG428840	G	Y	etw in den Wind schlagen	E	ignore sth	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG429398	G	Y	jdm schwer im Magen liegen	RW	not sit well with sb	EN	EN																n_idint_nan	n_idiom_None	der Magen:PART		
 GPG430128	G	Y	jdn kirre machen	CW	make sb nervous	DE1O	ST																n_idint_nan	n_idiom_None			
-GPG430792	G	N	locker laufen ()	V		ST	ST																n_idint_nan	n_idiom_None			
+GPG430792	G	Y	locker laufen ()	V		ST	ST																n_idint_nan	n_idiom_None			
 GPG431434	G	N	sich entmutigen lassen	V		EN	EN																n_idint_nan	n_idiom_None			
 GPG431714	G	Y	im Handumdrehen	A	in a jiffy	DE1O	DE1O	blitzschnell, in null Komma nichts, im Nu	https://de.wiktionary.org/w/index.php?title=im_Handumdrehen&oldid=10126378	2024-10-03	SYN	Y											n_idint_nan	n_idiom_None			
 GPG431957	G	N	groß rauskommen (o. groß herauskommen)	RW		EN	EN																n_idint_nan	n_idiom_None			
@@ -2575,7 +2595,7 @@ GPG437742	G	N	zugange sein	CW		DE1O	DE1O								HW	zugange sein	https://de.wikti
 GPG437872	G	Y	in Deutschland lebende Ausländer	CW	foreigners living in Germany	EN	EN																n_idint_nan	n_idiom_None			no art.
 GPG438085	G	Y	alt aussehen	RW	have problems (fig.)	EN	EN	<i>umgangssprachlich</i>: Probleme haben, sich in einer schwierigen Lage befinden	https://de.wiktionary.org/w/index.php?title=alt_aussehen&oldid=10658014	2026-05-07	BD				HW	alt aussehen	https://de.wiktionary.org/wiki/alt_aussehen					12	n_idint_12	n_idiom_10_50			
 GPG438366	G	Y	meine Güte!	CW	my heavens!	DE1O	DE1O																n_idint_nan	n_idiom_None			
-GPG438414	G	N	für jdm eine Lanze brechen	RW		ST	ST																n_idint_nan	n_idiom_None			
+GPG438414	G	Y	für jdm eine Lanze brechen	RW		ST	ST																n_idint_nan	n_idiom_None			
 GPG439120	G	Y	auf dem Teppich bleiben	RW	stay grounded, reasonable	DE1O	DE1O	umgangssprachlich: bei den Tatsachen bleiben, <b>nicht übertreiben</b>	https://de.wiktionary.org/w/index.php?title=auf_dem_Teppich_bleiben&oldid=10802786	2026-10-16	BD				HW	auf dem Teppich bleiben	https://de.wiktionary.org/wiki/auf_dem_Teppich_bleiben					1	n_idint_1	n_idiom_lt10			
 GPG439971	G	Y	das Wort aus dem Mund nehmen (o. Munde)	RW	take the word out of sb's mouth	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG440017	G	Y	jdm den Puls fühlen (o. jds Puls)	CW	feel sb's pulse	EN	EN																n_idint_nan	n_idiom_None			
@@ -2587,9 +2607,9 @@ GPG442339	G	N	das passt nicht zusammen	CW		EN	EN																n_idint_nan	n_id
 GPG442811	G	Y	jdn zur Kasse bitten	RW	call on sb to pay	EN	EN																n_idint_nan	n_idiom_None			use: bitten
 GPG443169	G	Y	ein Exempel statuieren	RW	make an example (of sb)	ST	ST								HW	ein Exempel statuieren	https://de.wiktionary.org/wiki/ein_Exempel_statuieren					23	n_idint_23	n_idiom_10_50			
 GPG443459	G	Y	am Arsch sein	RW		ST	ST								HW	am Arsch	https://de.wiktionary.org/wiki/am_Arsch					6	n_idint_6	n_idiom_lt10			
-GPG443968	G	Y	jdn im Stich lassen	RW	abandon (sb), leave (sb) in the lurch	DE1O	ST								HW	jemanden im Stich lassen	https://de.wiktionary.org/wiki/jemanden_im_Stich_lassen					137	n_idint_137	n_idiom_gt50			
+GPG443968	G	Y	jdn im Stich lassen	RW	abandon (sb), leave (sb) in the lurch	ST	ST								HW	jemanden im Stich lassen	https://de.wiktionary.org/wiki/jemanden_im_Stich_lassen					137	n_idint_137	n_idiom_gt50			
 GPG444258	G	Y	den Fall setzen	RW	assume the case (that ...)	ST	ST								HW	den Fall setzen	https://de.wiktionary.org/wiki/den_Fall_setzen					21	n_idint_21	n_idiom_10_50			
-GPG444854	G	Y	Schnick, Schnack, Schnuck	CW	rock, paper, scissors	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG444854	G	Y	Schnick, Schnack, Schnuck	CW	rock, paper, scissors	ST	ST																n_idint_nan	n_idiom_None			
 GPG444874	G	Y	etw außer Kraft setzen; außer Kraft treten	RW	put sth out of force (e.g., a law, treaty), go out of force	ST	ST																n_idint_nan	n_idiom_None			
 GPG445174	G	Y	nur graue Theorie sein	RW	be only ... theory	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG445372	G	N	mit/in feierlichem Ernst	RW		DE1O	DE1O																n_idint_nan	n_idiom_None			
@@ -2629,14 +2649,14 @@ GPG456308	G	Y	sich ein Bild von jdm/etw machen	RW	get a picture (overview) of sb
 GPG456470	G	N	etw in Betrieb nehmen	CW		EN	EN																n_idint_nan	n_idiom_None			
 GPG456738	G	Y	zum alten Eisen gehören (o. zählen)	RW	belong on the scrap heap	DE1O	ST								HW	zum alten Eisen zählen	https://de.wiktionary.org/wiki/zum_alten_Eisen_z%C3%A4hlen					0	n_idint_0	n_idiom_lt10			
 GPG457798	G	N	Sinn ergeben	CW		ST	ST																n_idint_nan	n_idiom_None			
-GPG457929	G	Y	großes Indianerehrenwort!	CW	≈"honest Injun!" (but phrase out of favor for obvious reasons)	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG457929	G	Y	großes Indianerehrenwort!	CW	≈"honest Injun!" (but phrase out of favor for obvious reasons)	ST	ST																n_idint_nan	n_idiom_None			
 GPG457980	G	Y	jdm einen Floh ins Ohr setzen	CW	put a flea in sb's ear	DE1O	DE1O																n_idint_nan	n_idiom_None			
 GPG458028	G	N	etw an Land ziehen	RW		ST	ST																n_idint_nan	n_idiom_None			
 GPG458654	G	Y	X gibt es seit Y	E	X has/have been around since Y (e.g., this animal has been around since the Cretaceous Period)	DE1O	ST																n_idint_nan	n_idiom_None	geben:PART		
 GPG458768	G	Y	schon bessere Zeiten gesehen haben	CW	have seen better days	EN	EN																n_idint_nan	n_idiom_None			
 GPG458873	G	Y	der Klotz am Bein	RW		DE1O	DE1O	die Belastung, der Last	https://de.wiktionary.org/w/index.php?title=albatross&oldid=10122543	2026-09-23	BD												n_idint_nan	n_idiom_None			
 GPG460387	G	Y	das Herz auf der Zunge tragen	RW	say what one thinks (e.g., like 'wear one's heart on one's sleeve' for showing how one feels)	DE1O	ST																n_idint_nan	n_idiom_None			
-GPG460415	G	Y	unauflöslich verbunden mit etw	CW	irrevocably tied to sth (related to sth, etc.)	EN	EN																n_idint_nan	n_idiom_None			
+GPG460415	G	Y	unauflöslich verbunden (jdm / mit jdm)	CW	irrevocably tied to sth (related to sth, etc.)	EN	EN																n_idint_nan	n_idiom_None			
 GPG460457	G	N	jdm auf die Füße fallen	RW		ST	ST																n_idint_nan	n_idiom_None			
 GPG460846	G	N	auf lange Sicht	RW		ST	ST																n_idint_nan	n_idiom_None			
 GPG462052	G	Y	an einer Blume riechen	CW	smell a flower (lit.)	ST	ST																n_idint_nan	n_idiom_None			
@@ -2705,7 +2725,7 @@ GPG488073	G	Y	die immer größere werdende Zahl (einer S.)	CW	the always increas
 GPG488461	G	Y	ein Hoch auf ....	CW	a toast to ...	EN	EN																n_idint_nan	n_idiom_None	das Hoch:PART		
 GPG488500	G	Y	jdn/etw an seiner Seite wissen (o. auf seiner Seit)	CW	know sb/sth is at one's site	EN	EN																n_idint_nan	n_idiom_None			
 GPG490900	G	Y	von der Wiege bis zur Bahre (o. Grabe)	RW	from the cradle to the grave	EN	EN								HW	von der Wiege bis zur Bahre	https://de.wiktionary.org/wiki/von_der_Wiege_bis_zur_Bahre					1	n_idint_1	n_idiom_lt10			
-GPG491444	G	Y	im Anschlag	A	aimed at sth (of a weapon)	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG491444	G	Y	im Anschlag	A	aimed at sth (of a weapon)	ST	ST																n_idint_nan	n_idiom_None			
 GPG491571	G	N	jdn zu seinem Glück zwingen	RW		DE1O	DE1O																n_idint_nan	n_idiom_None			
 GPG491756	G	N	ach, du grüne Neune!	CW		DE1O	DE1O																n_idint_nan	n_idiom_None			
 GPG492795	G	Y	den Ball hauen	CW		ST	ST																n_idint_nan	n_idiom_None			
@@ -2726,7 +2746,7 @@ GPG498619	G	Y	den Kürzeren ziehen	RW	draw the short straw	EN	EN								HW	den K
 GPG498756	G	N	jdm zur Hand gehen	RW		ST	ST								HW	jemandem zur Hand gehen	https://de.wiktionary.org/wiki/jemandem_zur_Hand_gehen					14	n_idint_14	n_idiom_10_50			
 GPG498836	G	Y	hie und da	RW		DE1O	DE1O	stellenweise; manchmal	https://de.wiktionary.org/w/index.php?title=hie_und_da&oldid=9647913	2023-01-14	SYN	Y			HW	hie und da	https://de.wiktionary.org/wiki/hie_und_da					12	n_idint_12	n_idiom_10_50			
 GPG499342	G	Y	von Haus aus	RW	from the start	DE1O	DE1O	ursprünglich	https://de.wiktionary.org/w/index.php?title=von_Haus_aus&oldid=10657897	2026-05-07	BD				HW	von Haus aus	https://de.wiktionary.org/wiki/von_Haus_aus					32	n_idint_32	n_idiom_10_50			
-GPG499887	G	Y	ausfindig machen (jdn)	V	find (sb)	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG499887	G	Y	ausfindig machen (jdn)	V	find (sb)	ST	ST																n_idint_nan	n_idiom_None			
 GPG500907	G	Y	die Brocken hinwerfen	RW	throw in the towel (but not: towel)	DE1O	DE1O																n_idint_nan	n_idiom_None			
 GPG502305	G	Y	einmal mehr	RW		DE1O	DE1O	ein weiteres Mal, wieder einmal	https://de.wiktionary.org/w/index.php?title=einmal_mehr&oldid=10624279	2026-08-02	BD				HW	einmal mehr	https://de.wiktionary.org/wiki/einmal_mehr					187	n_idint_187	n_idiom_gt50			
 GPG502489	G	Y	warm essen	V	eat a hot meal	ST	ST																n_idint_nan	n_idiom_None	warm:PART		
@@ -2736,6 +2756,7 @@ GPG503520	G	Y	im Parterre	A		ST	ST																n_idint_nan	n_idiom_None
 GPG503652	G	Y	wie man in den Wald hineinruft, so schallt es heraus	SPR	what goes around, comes around	EN	EN								HW	wie man in den Wald hineinruft, so schallt es heraus	https://de.wiktionary.org/wiki/wie_man_in_den_Wald_hineinruft%2C_so_schallt_es_heraus						n_idint_nan	n_idiom_None			
 GPG503727	G	Y	lebendig verbrennen (jdn)	A	burn (sb) alive	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG505098	G	Y	auf der Suche nach jdm/etw irren	CW	wander around in search of sb/sth	EN	EN																n_idint_nan	n_idiom_None	irren:PART		
+GPG505113	G	Y	bis später!	CW	see you later!	EN	EN																n_idint_nan	n_idiom_None			
 GPG505158	G	Y	sich auf jds Seite schlagen (o. stellen); auf jds Seite wechseln	RW	switch over to sb's side	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG505596	G	Y	in naher Zukunft (o. ferner)	CW	in the near future (o. distant)	ST	ST																n_idint_nan	n_idiom_None			
 GPG505802	G	Y	etw zu Papier bringen	RW	put sth in writing	EN	EN																n_idint_nan	n_idiom_None			
@@ -2770,7 +2791,7 @@ GPG516564	G	Y	den Kopf verlieren	RW	lose one's head	DE1O	ST								HW	den Kopf v
 GPG517499	G	Y	mit anderen Worten	A	in other words	EN	EN								ENHW	mit anderen Worten	https://en.wiktionary.org/wiki/mit_anderen_Worten					77	n_idint_77	n_idiom_gt50			
 GPG517628	G	Y	eine Warnung aussprechen	E		ST	ST																n_idint_nan	n_idiom_None			
 GPG517652	G	Y	ich drücke dir die Daumen!	CW	I'm keeping my fingers crossed for you!	EN	EN																n_idint_nan	n_idiom_None			
-GPG518077	G	Y	winke, winke machen	V	wave bye-bye	EN	EN																n_idint_nan	n_idiom_None			
+GPG518077	G	Y	winke, winke machen	V	wave bye-bye	EN	EN								HW	winke, winke machen	https://de.wiktionary.org/wiki/winke%2C_winke_machen						n_idint_nan	n_idiom_None			
 GPG518358	G	Y	sich etw zu eigen machen	RW	make sth one's own	DE1O	ST								ENHW	sich etwas zu eigen machen	https://en.wiktionary.org/wiki/sich_etwas_zu_eigen_machen					88	n_idint_88	n_idiom_gt50			
 GPG518381	G	Y	spröde Lippen	A	chapped lips	ST	ST																n_idint_nan	n_idiom_None	spröde:PART		
 GPG518494	G	Y	jdn aus dem Leben reißen	RW	kill sb	DE1O	ST																n_idint_nan	n_idiom_None			
@@ -2908,7 +2929,7 @@ GPG571053	G	Y	in Ohnmacht fallen	E	fall unconscious	DE1O	DE1O	das Bewusstsein ve
 GPG571130	G	Y	an vorderster Front	CW	at the front (of a battle)	EN	EN																n_idint_nan	n_idiom_None			
 GPG571812	G	Y	vier Buchstaben	RW	butt	DE1O	DE1O	der Popo	https://de.wiktionary.org/w/index.php?title=Popo&oldid=10646994	2026-04-27	SYN				ENHW	vier Buchstaben	https://en.wiktionary.org/wiki/vier_Buchstaben					12	n_idint_12	n_idiom_10_50			
 GPG572254	G	Y	ein gewaltsamer Tod	A	a violent death	EN	EN																n_idint_nan	n_idiom_None			
-GPG573406	G	Y	Luft holen	CW	take a breath	DE1O	ST																n_idint_nan	n_idiom_None			omit: auf~
+GPG573406	G	Y	Luft holen	CW	take a breath	ST	ST																n_idint_nan	n_idiom_None			omit: auf~
 GPG573518	G	N	es sich anders überlegen	RW		ST	ST								HW	es sich anders überlegen	https://de.wiktionary.org/wiki/es_sich_anders_%C3%BCberlegen					21	n_idint_21	n_idiom_10_50			
 GPG573593	G	Y	etwas durch die rosarote Brille sehen	CW	see sth through rose-colored glasses	EN	EN								HW	etwas durch die rosarote Brille sehen	https://de.wiktionary.org/wiki/etwas_durch_die_rosarote_Brille_sehen					0	n_idint_0	n_idiom_lt10			
 GPG573728	G	N	Anstalten machen (o. treffen)	RW		ST	ST								HW	Anstalten machen	https://de.wiktionary.org/wiki/Anstalten_machen	HW	Anstalten treffen	https://de.wiktionary.org/wiki/Anstalten_treffen		23	n_idint_23	n_idiom_10_50			
@@ -2929,19 +2950,19 @@ GPG581115	G	Y	auf und davon	RW		ST	ST								HW	auf und davon	https://de.wiktion
 GPG581195	G	Y	viral gehen	RW	go viral	DE1O	ST								HW	viral gehen	https://de.wiktionary.org/wiki/viral_gehen					19	n_idint_19	n_idiom_10_50			
 GPG581264	G	N	eine Schippe drauflegen	RW		DE1O	DE1O																n_idint_nan	n_idiom_None			
 GPG581759	G	Y	den Dienst versagen	RW	fail, stop working (e.g., one's eyesight)	ST	ST																n_idint_nan	n_idiom_None			
-GPG582406	G	Y	kein Wort herausbringen	CW	not say a word	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG582406	G	Y	kein Wort herausbringen	CW	not say a word	ST	ST																n_idint_nan	n_idiom_None			
 GPG582431	G	Y	sich um Kopf und Kragen reden	RW	talk oneself out of one's ...	DE1O	ST								HW	sich um Kopf und Kragen reden	https://de.wiktionary.org/wiki/sich_um_Kopf_und_Kragen_reden					1	n_idint_1	n_idiom_lt10			
 GPG582698	G	Y	in der jüngeren Vergangenheit (o. in jüngerer Vergangenheit)	CW	in the recent past	EN	EN																n_idint_nan	n_idiom_None			
 GPG583085	G	N	Schindluder treiben (mit etw)	CW		ST	ST								HW	mit etwas Schindluder treiben	https://de.wiktionary.org/wiki/mit_etwas_Schindluder_treiben	HW	mit jemandem Schindluder treiben	https://de.wiktionary.org/wiki/mit_jemandem_Schindluder_treiben		2	n_idint_2	n_idiom_lt10			
 GPG583335	G	Y	in jds Beuteschema passen	CW	be what sb is into (e.g., when dating)	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG583987	G	Y	aus dem Rahmen fallen	RW		ST	ST								HW	aus dem Rahmen fallen	https://de.wiktionary.org/wiki/aus_dem_Rahmen_fallen					23	n_idint_23	n_idiom_10_50			
-GPG584096	G	Y	jdn in den Arm kneifen	CW	pinch sb's arm	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG584096	G	Y	jdn in den Arm kneifen	CW	pinch sb's arm	ST	ST																n_idint_nan	n_idiom_None			
 GPG584369	G	Y	im Berg	A	in the earth's crust	EN	EN																n_idint_nan	n_idiom_None			
 GPG585191	G	N	Kasse machen	RW		DE1O	DE1O																n_idint_nan	n_idiom_None			
 GPG585500	G	Y	sein Image aufpolieren	RW	polish up one's image	EN	EN																n_idint_nan	n_idiom_None			
 GPG585614	G	Y	das Sagen haben; die Fäden in der Hand haben	RW	have the say (authority)	ST	ST								HW	das Sagen haben	https://de.wiktionary.org/wiki/das_Sagen_haben	HW	die Fäden in der Hand haben	https://de.wiktionary.org/wiki/die_F%C3%A4den_in_der_Hand_haben		19	n_idint_19	n_idiom_10_50			
 GPG585736	G	Y	sich in Luft auflösen	RW	vanish into thin air	DE1O	ST								HW	sich in Luft auflösen	https://de.wiktionary.org/wiki/sich_in_Luft_aufl%C3%B6sen					12	n_idint_12	n_idiom_10_50			
-GPG586278	G	Y	jdn in seinen Bann ziehen (o. schlagen); in jds Bann stehen	CW	... sb under one's spell	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG586278	G	Y	jdn in seinen Bann ziehen (o. schlagen); in jds Bann stehen	CW	... sb under one's spell	ST	ST																n_idint_nan	n_idiom_None			
 GPG586412	G	Y	etw in Zweifel ziehen	CW	put sth in doubt	EN	EN																n_idint_nan	n_idiom_None			
 GPG586919	G	Y	die letztwillige Verfügung	CW	the last will and testament	DE1	DE1																n_idint_nan	n_idiom_None			
 GPG587118	G	Y	jede Menge (einer S.)	CW	a host (of sth) (large amount)	DE1O	ST																n_idint_nan	n_idiom_None			
@@ -3098,7 +3119,7 @@ GPG651308	G	Y	ein Wörtchen mitzureden haben (o. ein Wort)	CW	have a (brief) wor
 GPG651951	G	Y	jdm einen Kuss auf die Lippen drücken	CW	give sb a peck on the lips	EN	EN																n_idint_nan	n_idiom_None			give longer phrase than: jdm ein- auf~
 GPG652549	G	Y	zu keiner Zeit	A	at no time	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG653134	G	Y	in die Knie zwingen	RW	force sb to their knees	EN	EN								HW	jemanden in die Knie zwingen	https://de.wiktionary.org/wiki/jemanden_in_die_Knie_zwingen					15	n_idint_15	n_idiom_10_50			
-GPG653557	G	Y	sich Mut antrinken	CW	drink to have courage for sth	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG653557	G	Y	sich Mut antrinken	CW	drink to have courage for sth	ST	ST																n_idint_nan	n_idiom_None			
 GPG653631	G	Y	Grips haben	CW		ST	ST																n_idint_nan	n_idiom_None			
 GPG653688	G	N	Beziehungen sind das halbe Leben	CW		ST	ST																n_idint_nan	n_idiom_None			
 GPG654229	G	Y	um jeden Preis	RW	at any cost	EN	EN								HW	um jeden Preis	https://de.wiktionary.org/wiki/um_jeden_Preis					78	n_idint_78	n_idiom_gt50			
@@ -3334,6 +3355,7 @@ GPG746569	G	Y	die Gelegenheit ergreifen	CW	seize the opportunity	DE1O	ST								
 GPG746603	G	Y	eine leere Drohung	CW	an empty threat	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG746933	G	Y	früher oder später	RW		ST	ST								HW	früher oder später	https://de.wiktionary.org/wiki/fr%C3%BCher_oder_sp%C3%A4ter					63	n_idint_63	n_idiom_gt50			
 GPG747103	G	Y	jdn über etw aufklären	V	clear sth up to sb	DE1O	DE1O																n_idint_nan	n_idiom_None			
+GPG747302	G	Y	nicht um eine Antwort verlegen sein	CW	not be at a loss for an answer	ST	ST																n_idint_nan	n_idiom_None			
 GPG747351	G	Y	eine Überraschung erleben	CW	experience a surprise	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG747461	G	Y	in freier Wildbahn	RW		ST	ST								HW	in freier Wildbahn	https://de.wiktionary.org/wiki/in_freier_Wildbahn					104	n_idint_104	n_idiom_gt50			
 GPG747476	G	Y	Wasser predigen und Wein trinken	CW		ST	ST																n_idint_nan	n_idiom_None			
@@ -3552,7 +3574,7 @@ GPG832310	G	Y	ein freiwilliger Feuerwehrmann	CW	a volunteer fireman	EN	EN							
 GPG832902	G	N	sich mit D über A hinweg trösten	CW		ST	ST																n_idint_nan	n_idiom_None			
 GPG833678	G	Y	den Mut aufbringen ZUS	CW	summon up the courage to do sth	DE1O	DE1O																n_idint_nan	n_idiom_None	∅		
 GPG834074	G	Y	in Vertretung	RW		ST	ST								ENHW	in Vertretung	https://en.wiktionary.org/wiki/in_Vertretung				im Auftrag	105	n_idint_105	n_idiom_gt50			
-GPG835951	G	Y	Sozialhilfe beziehen	CW	regularly draw income support	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG835951	G	Y	Sozialhilfe beziehen	CW	regularly draw income support	ST	ST																n_idint_nan	n_idiom_None			
 GPG836296	G	Y	die Kräfte einer P. schwinden	CW		ST	ST																n_idint_nan	n_idiom_None			
 GPG836526	G	Y	eine Debatte lostreten ()	CW	kick off a debate	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG836571	G	Y	am Himmel	CW		ST	ST																n_idint_nan	n_idiom_None			
@@ -3827,7 +3849,7 @@ GPG942176	G	Y	etwas auf dem Buckel haben (z. B., genug)	RW	have something on one
 GPG942371	G	Y	ich wurde getrennt	CW	I was dumped (my wife separated from me)	EN	EN																n_idint_nan	n_idiom_None			
 GPG942475	G	Y	jdm eine Brücke bauen	CW		DE1O	DE1O	jdm helfen	https://de.wiktionary.org/w/index.php?title=Br%C3%BCcke&oldid=10820969	2026-11-07	RWDEF												n_idint_nan	n_idiom_None			
 GPG943728	G	N	auf der Matte stehen	CW		DE1O	DE1O																n_idint_nan	n_idiom_None			
-GPG944579	G	Y	was zum Fick	CW		ST	ST																n_idint_nan	n_idiom_None			
+GPG944579	G	Y	was zum Fick	CW	what the fuck	ST	ST																n_idint_nan	n_idiom_None			
 GPG944788	G	Y	nach dem Rechten sehen	RW	see if everything is ok	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG945854	G	Y	wie ein Schwein bluten	CW	bleed like a pig	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG946649	G	Y	aus der Mode kommen	RW	fall out of fashion	EN	EN																n_idint_nan	n_idiom_None			
@@ -3868,7 +3890,6 @@ GPG958110	G	Y	ein gutes Pflaster (o. teures)	RW	a good location (e.g., for earni
 GPG958287	G	Y	Quadratur des Kreises	RW	an impossible task	DE1O	DE1O								HW	Quadratur des Kreises	https://de.wiktionary.org/wiki/Quadratur_des_Kreises					13	n_idint_13	n_idiom_10_50			
 GPG958398	G	Y	ins Gras beißen	RW	bite the dust	DE1	DE1	<i>umgangssprachlich</i>: <b>sterben</b>, den Löffel abgeben, den Jordan überschreiten	https://de.wiktionary.org/w/index.php?title=ins_Gras_bei%C3%9Fen&oldid=10653126	2026-05-02	BDSYN												n_idint_nan	n_idiom_None			
 GPG958614	G	N	in einer Umfrage bei X Prozent liegen	CW		ST	ST																n_idint_nan	n_idiom_None			
-GPG959216	G	Y	die ungerechte Verteilung [einer S.]	CW	the unjust distribution [of sth]	EN	EN																n_idint_nan	n_idiom_None			
 GPG959249	G	Y	Raum für etw schaffen	CW	make room for sth	EN	EN																n_idint_nan	n_idiom_None			
 GPG959671	G	N	eine Sendung ausstrahlen (o. bringen)	CW		ST	ST																n_idint_nan	n_idiom_None			
 GPG959803	G	N	für Recht erkannt haben	CW		ST	ST																n_idint_nan	n_idiom_None			
