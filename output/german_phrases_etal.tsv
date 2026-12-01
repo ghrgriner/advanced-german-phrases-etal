@@ -131,7 +131,7 @@ GPM087446	M	Y	schon in den Startlöchern sitzen	V	be raring to go															
 GPM087796	M	Y	die Zeiten haben sich geändert	E	times have changed																				?		
 GPM089162	M	Y	mir schlug das Herz bis zum Hals(e)	E	my heart was in my throat																						
 GPM089324	M	Y	und so weiter	A	and so on, et cetera								usw.	give abbr.													
-GPM089686	M	Y	teils ... teils ...	E	partly																						
+GPM089686	M	Y	teils ... teils ...	E	partly X, partly Y																						
 GPM090314	M	Y	im Klo runterspülen (etw)	V	flush (sth) down the toilet																				runterspielen:PART		
 GPM090780	M	Y	den Spieß umdrehen	E	turn the tables										HW	den Spieß umdrehen	https://de.wiktionary.org/wiki/den_Spie%C3%9F_umdrehen					22	n_idint_22	n_idiom_10_50			
 GPM093692	M	Y	egal, wie	CW	no matter how								egal, wie schnell sie fährt, fahre ich mit ihr	no matter how fast she drives, I'm riding with her													
@@ -862,7 +862,7 @@ GPM552313	M	N	undicht sein; lecken	V	be leaky, leak								das Dach / die Tank /
 GPM552327	M	Y	sich massieren lassen; eine Massage bekommen	V	get a massage																						two of the answers are NVV
 GPM552621	M	Y	die europäische Integration	N	the European integration																						
 GPM553146	M	N	vom Leder ziehen	V									XYZ, zog A vom Leder		HW	vom Leder ziehen	https://de.wiktionary.org/wiki/vom_Leder_ziehen					1	n_idint_1	n_idiom_lt10			
-GPM553443	M	Y	die Augen tränen lassen	CW	make sb's eyes water								die Gase lassen die Augen tränen [deWK]	the gasses make the eyes water													
+GPM553443	M	Y	die Augen tränen lassen	CW	make sb's eyes water								die Gase lassen die Augen tränen [deWK]	the gases make the eyes water													
 GPM553957	M	Y	das beruht auf Gegenseitigkeit	E	the feeling is mutual																		n_idint_nan	n_idiom_None	die Gegenseitigkeit:PART		
 GPM554467	M	Y	noch nicht; noch kein-	A	not yet								ich habe noch nicht gegessen; ich habe noch kein Auto gekauft	I haven't eaten yet; I haven't bought a car yet													see table
 GPM555858	M	Y	von links	A	from the left																						
@@ -1341,14 +1341,14 @@ GPM848450	M	Y	zum Arzt	A	to the doctor								ich muss diesen Nachmittag zum Arz
 GPM849021	M	Y	an der Spitze (einer S.) stehen; führen (etw)	V	lead (sth)								X steht an der Spitze der Verkaufsteilung (o. X führte die V...)	he leads the sales department													1: prep phrase + vb, 2: vb (lead)
 GPM852078	M	Y	Kette rauchen	E	chain-smoke								sie raucht Kette; der Kettenraucher	she's a chain smoker; give noun for person													
 GPM854729	M	Y	oder so	E	or so (giving an approximate number)								5 Meter oder so	5 meters or so													
-GPM854780	M	Y	der obere Atemweg	CW	the upper respiratory tract																						
+GPM854780	M	Y	die oberen Atemwege	CW	the upper respiratory tract																						
 GPM854896	M	Y	wo waren wir stehen geblieben?	CW	where did we let off? (e.g., when resuming an interrupted discussion)																						
 GPM857313	M	N	die äußere Erscheinung; das Aussehen	N	appearance								in seiner äußeren Erscheinung ist er ein X-er Mensch; gutes Aussehen verbessert die Karrierechancen													9.5	
 GPM859599	M	Y	hervorragend in etw sein	V	excel in sth								er war hervorragend in Leichtathletik (o. herausragend?)	he was outstanding in track and field													see table
 GPM859749	M	Y	X hat das Image von Y beschädigt	CW	X has damaged the image of Y								X hat dem Image von Y geschadet	change the verb													omit: gekratzt
 GPM859872	M	N	weibliche List	N									mit weiblicher List														
 GPM860232	M	Y	groß angelegt	A	large scale								eine spätere, groß angelegte Studie (einer S.)	a later, large-scale study (of sth)													
-GPM860903	M	Y	weniger X (X = Adj.)	A	less X (X = adj.)								eine weniger X-e Y	a less X Y (X = adj.)													
+GPM860903	M	Y	weniger X (X = Adj.)	A	less X (X = adj.)								eine weniger X-e Y	a less X Y (X = adj., Y = f. noun)													
 GPM861046	M	N	alle zwei Wochen; zweiwöchentlich	E	every two weeks, biweekly								zweimonatlich; zweistündlich; halbstündlich	every two month													
 GPM861416	M	Y	die vorstehenden Zähnen (Pl.)	N	the buck teeth																						
 GPM862520	M	Y	ein einstimmiges Urteil fällen	E	issue an unanimous verdict								Schuldspruch	if guilty verdict													
@@ -1699,7 +1699,7 @@ GPG057404	G	Y	sich auf seinen Lorbeeren ausruhen (o. auf den)	CW	rest on one's l
 GPG057473	G	Y	jdm/etw haftet der Makel (einer S.) an	CW		ST	ST																n_idint_nan	n_idiom_None			
 GPG057537	G	Y	in flagranti	RW	in the act (Latin version)	DE1O	ST								HW	in flagranti	https://de.wiktionary.org/wiki/in_flagranti					25	n_idint_25	n_idiom_10_50			
 GPG058554	G	N	jdm jeden Wunsch von den Augen ablesen	RW		EN	EN																n_idint_nan	n_idiom_None			
-GPG059044	G	Y	an Attraktivität verlieren	CW	lose attractiveness	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG059044	G	Y	an Attraktivität verlieren	CW	lose attractiveness	ST	ST																n_idint_nan	n_idiom_None			
 GPG059304	G	Y	A Majuskel	CW	capital A	DE1O	DE1O																n_idint_nan	n_idiom_None			
 GPG059994	G	N	die Gemüter erhitzen	RW		EN	EN																n_idint_nan	n_idiom_None			
 GPG060555	G	Y	ans Limit gehen	CW	go to the limit	DE1O	ST																n_idint_nan	n_idiom_None			
@@ -2112,7 +2112,7 @@ GPG230599	G	Y	den Geist aus der Flasche lassen	CW	let the genie out of the bottl
 GPG230813	G	Y	jdn in Ruhe lassen	RW	leave sb alone	EN	EN																n_idint_nan	n_idiom_None			
 GPG231231	G	Y	die gedrückte Stimmung	CW	the somber atmosphere	ST	ST																n_idint_nan	n_idiom_None			
 GPG231425	G	Y	Vorsorge treffen	V	make preparations	DE1O	ST																n_idint_nan	n_idiom_None			
-GPG232495	G	Y	die Kasse einer S. füllen	CW	fill the coffers of sth	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG232495	G	Y	die Kasse einer S. füllen	CW	fill the coffers of sth	ST	ST																n_idint_nan	n_idiom_None			
 GPG232967	G	N	mit einem Mal	RW		ST	ST								HW	mit einem Mal	https://de.wiktionary.org/wiki/mit_einem_Mal					19	n_idint_19	n_idiom_10_50			
 GPG233070	G	Y	X der Große	CW	X the Great (e.g.,, Alexander the Great)	ST	ST																n_idint_nan	n_idiom_None			
 GPG233079	G	Y	im Geld schwimmen	RW	be swimming in money	ST	ST								HW	im Geld schwimmen	https://de.wiktionary.org/wiki/im_Geld_schwimmen					0	n_idint_0	n_idiom_lt10			
@@ -2263,7 +2263,7 @@ GPG288824	G	N	der leitende Angestellte	CW		DE1	DE1																n_idint_nan	n_
 GPG288831	G	Y	dies und das	RW	this and that	DE1O	ST								HW	dies und das	https://de.wiktionary.org/wiki/dies_und_das					12	n_idint_12	n_idiom_10_50			
 GPG289029	G	Y	Ebbe und Flut	CW	ebb and flow	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG289259	G	Y	bei klarem Himmel	CW	when the sky is clear	ST	ST																n_idint_nan	n_idiom_None			
-GPG289616	G	Y	an Einfluss verlieren	CW	lose influence	DE1O	ST																n_idint_nan	n_idiom_None			
+GPG289616	G	Y	an Einfluss verlieren	CW	lose influence	ST	ST																n_idint_nan	n_idiom_None			
 GPG291676	G	N	dem Anlass entsprechend	A		DE1O	DE1O																n_idint_nan	n_idiom_None			
 GPG292020	G	Y	in Versuchung sein	CW	be tempted	DE1O	ST																n_idint_nan	n_idiom_None			
 GPG292675	G	Y	eine Tür aufstoßen	CW	... open a door	DE1O	ST																n_idint_nan	n_idiom_None			
@@ -2527,7 +2527,7 @@ GPG408162	G	Y	eine Kröte schlucken	RW		ST	ST																n_idint_nan	n_idiom
 GPG408322	G	Y	jdm am Herzen liegen	RW	be close to one's own heart	ST	ST								HW	jemandem am Herzen liegen	https://de.wiktionary.org/wiki/jemandem_am_Herzen_liegen					86	n_idint_86	n_idiom_gt50			
 GPG409009	G	Y	eine Schneise schlagen	RW	cut a wide path (e.g., in a forest for heavy machinery)	ST	ST																n_idint_nan	n_idiom_None			
 GPG410087	G	N	jdn auf den Beinen halten	RW		EN	EN																n_idint_nan	n_idiom_None			
-GPG410860	G	Y	an Wert verloren	CW	lose value	DE1O	ST																n_idint_nan	n_idiom_None	der Wert:PART		
+GPG410860	G	Y	an Wert verloren	CW	lose value	ST	ST																n_idint_nan	n_idiom_None	der Wert:PART		
 GPG412635	G	N	auf den Plan treten	RW		ST	ST								HW	auf den Plan treten	https://de.wiktionary.org/wiki/auf_den_Plan_treten					22	n_idint_22	n_idiom_10_50			
 GPG412946	G	Y	Ränder um die Augen	A	rings around one's eyes	ST	ST																n_idint_nan	n_idiom_None	der Rand:PART		
 GPG413054	G	Y	reden wie ein Wasserfall	CW	talk non-stop (like a ...)	ST	ST																n_idint_nan	n_idiom_None			
