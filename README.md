@@ -12,14 +12,14 @@ the notes with sufficiently complete information.
   study some cards as cloze sentences.
 - About 600 notes have secondary German answers (`de3` field). We have
   provided English prompts for most of these.
-- There are over 1500 example sentences (or longer excerpts). These are for
-  about 1400 of the notes. These are mostly made available in cloze (fill-in-the-blank)
+- There are over 2400 example sentences (or longer excerpts). These are for
+  about 1800 of the notes. These are mostly made available in cloze (fill-in-the-blank)
   format where the key German words are replaced by blanks with the answers
   in a separate field. We don't provide English translations for these sentences.
-- We provide a deck with n=2204 notes. There is also an updated text file that
-  can be loaded with n=3292 notes. The selection criteria for the
-  deck used is given on the wiki. The deck only has one card type and we
-  provide the front and back templates and styling in text files as well for
+- We provide a deck with n=3370 notes. There is also an updated text file that
+  can be loaded with n=3394 notes and more example sentences than the pre-made deck.
+  The selection criteria for the deck used is given on the wiki. The deck only has
+  one card type and we provide the front and back templates and styling in text files as well for
   users that prefer not to use the pre-made .apkg deck.
 - Audio is not provided.
 - There are some noun phrases and many phrases with verbs. We don't provide
