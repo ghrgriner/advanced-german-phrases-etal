@@ -24,7 +24,7 @@ OUTPUT_FILE = '../output/german_phrases_deck.tsv'
 FIELDS_FILE = '../output/german_phrases_deck_fields.tsv'
 
 OUTVARS = ['note_id','sheet_is_M','en1','de1','de1_hint','part_of_speech',
-    'de_answer','de_ans_cit','de_ans_cit_more','related_entries',
+    'de_answer','de_ans_cit','de_ans_cit_more','related_entries','see_also',
     'gc_front_is_DE1O','gc_front_is_DE1_or_DE1O','gc_front_is_EN',
     'gc_front_is_ST','n_de1','dib_chapter_list',
     'de3_1','de3p_1','de3_2','de3p_2','de3_3','de3p_3',
@@ -148,12 +148,16 @@ def main():
     pg = pd.read_csv(PG_FILE, sep='\t', quoting=csv.QUOTE_NONE, keep_default_na=False)
     ex = ex.merge(pg[['url','citation']].rename(columns = {'citation': 'pg_cit'}),
                   left_on='ref_url', right_on='url', how='left')
+    # TODO: get rid of fillna and just set missing to '' on read
     ex['pg_cit'] = ex.pg_cit.fillna('')
     ex['ref_url'] = ex.ref_url.fillna('')
     ex['ex_cit'] = ex[['ref_url','ref_dt','pg_cit']].apply(make_citation_ex, axis=1)
     ex['ex_ob'] = np.where(ex.ref_sect == 'BACK', 'Y', '')
     ex['ex_cit'] = np.where(ex.ref_sect == 'PART', '', ex.ex_cit)
     notes['de_ans_ref_url'] = notes.de_ans_ref_url.fillna('')
+    notes['en1'] = notes.en1.fillna('')
+    notes['see_also'] = notes.see_also.fillna('')
+    ##notes.loc[ (notes.see_also != '') & (notes.en1 != '') & (notes.orig_gc_front == 'ST') & (notes.gc_front != 'ST'), 'gc_front' ] = 'EN'
     notes['de_ans_cit'] = notes[['de_ans_ref_url','de_ans_ref_dt']].apply(make_citation_de_ref, axis=1)
     notes['de_ans_cit_more'] = notes.de_ans_ref_more
     vars_ = ['wk_url_1','wk_title_1','wk_url_2','wk_title_2']

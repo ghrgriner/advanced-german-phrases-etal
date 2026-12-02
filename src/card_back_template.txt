@@ -55,6 +55,7 @@
 </table>
 <br>
 {{#related_entries}}Related entries: {{related_entries}}<hr>{{/related_entries}}
+{{#see_also}}See also: {{see_also}}<hr>{{/see_also}}
 {{#gc_front_is_DE1O}}
     {{#exc_template_1}}{{exc_filled_1}}{{#ex_cit_1}} [a]{{/ex_cit_1}}<br>{{/exc_template_1}}
     {{#exc_template_2}}{{exc_filled_2}}{{#ex_cit_2}} [b]{{/ex_cit_2}}<br>{{/exc_template_2}}
