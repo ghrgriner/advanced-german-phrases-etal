@@ -140,6 +140,14 @@ English translation or prompt would typically be on the front.
 The fields for `output/german_phrases_etal.tsv` and `output/german_phrases_examples.tsv`
 are documented in the wiki [here](https://github.com/ghrgriner/advanced-german-phrases-etal/wiki/Text-file-fields).
 
+## Repository history
+
+We do not plan to story much, if any, history in this repository. That is,
+only the latest deck will be available in `.apkg` format at any time. This
+is consistent with how flashcard decks are distributed elsewhere (e.g., on AnkiWeb).
+This principle will also be periodically applied to the `.tsv` files and other
+repository content.
+
 # Wiki
 
 The repository [wiki](https://github.com/ghrgriner/advanced-german-phrases-etal/wiki) has
