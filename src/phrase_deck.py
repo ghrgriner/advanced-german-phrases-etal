@@ -35,7 +35,7 @@ OUTVARS = ['note_id','sheet_is_M','de1','de1_hint','part_of_speech',
 'ex_ob_2','ex_hint_2','exc_template_2','exc_answer_2','exc_filled_2','ex_cit_2',
 'ex_ob_3','ex_hint_3','exc_template_3','exc_answer_3','exc_filled_3','ex_cit_3',
 'ex_ob_4','ex_hint_4','exc_template_4','exc_answer_4','exc_filled_4','ex_cit_4',
-    'wk_cit_1','wk_cit_2',
+    'wk_cit_1','wk_cit_2','rw_freq_src','rw_freq_manrev',
 #    'sort_order',
          ]
 
