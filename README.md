@@ -17,19 +17,18 @@ the notes with sufficiently complete information.
   over 2000 of the notes. These are mostly made available in cloze (fill-in-the-blank)
   format where the key German words are replaced by blanks with the answers
   in a separate field. We don't provide English translations for these sentences.
-- We provide a deck with n=3656 notes. <!---   There is also an updated text file that
-  can be loaded with n=3656 notes and more example sentences than the pre-made deck. -->
+- We provide a deck with n=3687 notes. <!---   There is also an updated text file that
+  can be loaded with n=3687 notes and more example sentences than the pre-made deck. -->
   The selection criteria for the deck used is given on the wiki. The deck only has
   one card type and we provide the front and back templates and styling in text files as well for
   users that prefer not to use the pre-made .apkg deck.
 - The deck (both the `.tsv` file and `.apkg` file) are partially ordered.
   The first notes are entries from Deutsch im Blick or Grimm Grammar (see below)
   ordered by chapter (but not by section in the chapter) (n=188). These are followed by
-  notes where a frequency estimate is available in `rw_freq` (descending frequency) (n=717).
-  These are followed by the remaining notes where `sheet == 'M'` (n=1168), followed by
-  the remaining notes from `sheet == 'G'` (n=1583). The notes in these last two sections
-  are ordered by `note_id`, which is random.
-  In the future we may calculate `rw_freq` for more notes.
+  notes where a frequency estimate is available in `rw_freq` (descending frequency).
+  Note that in some cases the frequency estimate is likely too high. These counts should
+  probably be corrected using a manual review. Most of these have `rw_freq_manrev == 'P'`
+  (for 'Pending'). There are about 75 such notes.
 - Audio is not provided.
 - There are some noun phrases and many phrases with verbs. We don't provide
   plural variants of the noun phrases or verb tenses for the verbs.
