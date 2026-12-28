@@ -71,11 +71,9 @@
 {{/gc_front_is_DE1O}}
 <br>
 <div style='font-family: Liberation Sans; font-size: 14px;'>
-{{#gc_front_is_DE1_or_DE1O}}
-  {{#de_ans_cit}}[*]
-    {{de_ans_cit}}{{#de_ans_cit_more}} See page for more options.{{/de_ans_cit_more}}<hr>
-  {{/de_ans_cit}}
-{{/gc_front_is_DE1_or_DE1O}}
+{{#de_ans_cit}}[*]
+  {{de_ans_cit}}{{#de_ans_cit_more}} See page for more options.{{/de_ans_cit_more}}<hr>
+{{/de_ans_cit}}
 {{#en1_cit}}[#] {{en1_cit}}<hr>{{/en1_cit}}
 {{#ex_cit_1}}[a] {{ex_cit_1}}<br>{{/ex_cit_1}}
 {{#ex_cit_2}}[b] {{ex_cit_2}}<br>{{/ex_cit_2}}
