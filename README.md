@@ -7,18 +7,19 @@ these files as a 'deck' in the documentation because we intend for users
 to turn this into a flashcard deck for study and we provide a deck for
 the notes with sufficiently complete information.
 
-- Over 3000 notes have English translations of the primary German field
+- Over 3100 notes have English translations of the primary German field
   in the `en1` field. This is not to say that the other cards are
-  unusable, as we study some cards as cloze sentences. English
+  unusable, as some cards are studied as cloze sentences and other cards
+  have an answer only in German. English
   translations or prompts are also sometimes available in other fields.
 - About 600 notes have secondary German answers (`de3` field). We have
   provided English prompts for most of these.
-- There are over 2600 example sentences (or longer excerpts). These are for
-  over 2000 of the notes. These are mostly made available in cloze (fill-in-the-blank)
+- There are over 2800 example sentences (or longer excerpts). These are for
+  over 2200 of the notes. These are mostly made available in cloze (fill-in-the-blank)
   format where the key German words are replaced by blanks with the answers
   in a separate field. We don't provide English translations for these sentences.
-- We provide a deck with n=3687 notes. <!---   There is also an updated text file that
-  can be loaded with n=3687 notes and more example sentences than the pre-made deck. -->
+- We provide a deck with n=3781 notes. <!---   There is also an updated text file that
+  can be loaded with n=3781 notes and more example sentences than the pre-made deck. -->
   The selection criteria for the deck used is given on the wiki. The deck only has
   one card type and we provide the front and back templates and styling in text files as well for
   users that prefer not to use the pre-made .apkg deck.
